@@ -1,3 +1,6 @@
+> **Архів.** Цей репозиторій більше не розвивається: продукт тепер — **BeeOne**, один репозиторій [OlexandrDevelop/beeone](https://github.com/OlexandrDevelop/beeone) (гілка `main`: ядро `core/`, облік `app/`, розгортання `deploy/`).
+> This repository is archived. The product is now BeeOne: https://github.com/OlexandrDevelop/beeone
+
 # HiveBooks
 
 Встановлення однією командою: `./install.sh` ([інструкція](DEPLOY.md)).
